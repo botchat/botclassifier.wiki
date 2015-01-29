@@ -28,7 +28,7 @@ botresid     | botres                | botresweight
 
 # botquesres
 
-_this is third table that shows relation between the **botresponse and **botquestion** ._
+_this is third table that shows relation between the **botresponse** and **botquestion** ._
 
 quesresid     | forbotresid          | forbotquesid   
 ------------ | --------------------- | -------------- 
