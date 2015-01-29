@@ -20,7 +20,18 @@ botquesid    | botques               | botquesweight
 
 _This table store Responces from the chatbot for an question asked from the **botquestion** table_
 
-botresid     | botres                | botresweight   | forbotquesid
------------- | --------------------- | -------------- | -------------
-1            | hi          | 1 | 4
-2            | yes | 2 | 3
+botresid     | botres                | botresweight   
+------------ | --------------------- | -------------- 
+1            | hi          | 1 
+2            | yes | 2 
+
+
+# botquesres
+
+_this is third table that shows relation between the **botresponse and **botquestion** ._
+
+quesresid     | forbotresid          | forbotquesid   
+------------ | --------------------- | -------------- 
+1            | 1    | 4 
+2            | 2 | 2
+3  | 2 | 3 
