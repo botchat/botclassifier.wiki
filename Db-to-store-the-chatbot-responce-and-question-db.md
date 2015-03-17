@@ -38,18 +38,18 @@ quesresid     | forbotresid          | forbotquesid
 
 
 this the db regarding chat with bot an another bot
-i.e our bot chat with another bot for collecting the logs and create its db
+i.e our bot chat with another bot for collecting the logs and create its db<br/>
 eg : chat
 
-our bot   : hi                     =>  botquesid = 4  at this time botquesweight = 1
-cloud bot : hi                     =>  botresid = 1  at this time  botresweight = 1
-our bot   : how are you?           =>  botquesid = 1 at this time  botquesweight = 1
-cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 1
-our bot   : are you good thinker?  =>  botquesid = 2  at this time botquesweight = 1
-cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 2(here its added  response wt.)
-continue...... chat
+ ```our bot   : hi                     =>  botquesid = 4  at this time botquesweight = 1```<br/>
+ ```cloud bot : hi                     =>  botresid = 1  at this time  botresweight = 1```<br/>
+ ```our bot   : how are you?           =>  botquesid = 1 at this time  botquesweight = 1```<br/>
+ ```cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 1```<br/>
+ ```our bot   : are you good thinker?  =>  botquesid = 2  at this time botquesweight = 1```<br/>
+ ```cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 2(here its added  response wt.)```<br/>
+ ```continue...... chat```<br/>
 
-there is third table **botresponse** which  maps between 
+There is third table **botresponse** which  maps between 
 multiple questions has same response 
 
 AT this time i am blocked on upto what limit the our bot should chat...
