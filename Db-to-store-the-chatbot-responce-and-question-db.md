@@ -35,3 +35,27 @@ quesresid     | forbotresid          | forbotquesid
 1            | 1    | 4 
 2            | 2 | 2
 3  | 2 | 3 
+
+
+this the db regarding chat with bot an another bot
+i.e our bot chat with another bot for collecting the logs and create its db
+eg : chat
+
+our bot   : hi                     =>  botquesid = 4  at this time botquesweight = 1
+cloud bot : hi                     =>  botresid = 1  at this time  botresweight = 1
+our bot   : how are you?           =>  botquesid = 1 at this time  botquesweight = 1
+cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 1
+our bot   : are you good thinker?  =>  botquesid = 2  at this time botquesweight = 1
+cloud bot : yes                    =>  botresid = 2  at this time  botresweight = 2(here its added  response wt.)
+continue...... chat
+
+there is third table **botresponse** which  maps between 
+multiple questions has same response 
+
+AT this time i am blocked on upto what limit the our bot should chat...
+for current i think 20 question our enough 
+
+**Note:- this db is to collect the bot response *not for the classifier* current** 
+**we need more analysis regarding it to classify the bot then human** 
+
+**We can use this [http://www.nltk.org/](NLKT) library the know about the response**   
