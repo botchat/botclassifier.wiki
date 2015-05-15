@@ -4,3 +4,5 @@
 [help for chat code](https://pythonism.wordpress.com/2010/04/18/a-simple-chatbot-in-python/) site ref
 
 [chatbot in python ] (http://rodic.fr/blog/python-chatbot-1/) : it great help.
+
+http://courses.ischool.berkeley.edu/i256/f06/projects/bonniejc.pdf
