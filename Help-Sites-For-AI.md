@@ -6,3 +6,7 @@
 [chatbot in python ] (http://rodic.fr/blog/python-chatbot-1/) : it great help.
 
 http://courses.ischool.berkeley.edu/i256/f06/projects/bonniejc.pdf
+
+http://www.radiolab.org/story/137407-talking-to-machines/
+
+http://www.nltk.org/book/
