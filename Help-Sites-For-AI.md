@@ -10,3 +10,5 @@ http://courses.ischool.berkeley.edu/i256/f06/projects/bonniejc.pdf
 http://www.radiolab.org/story/137407-talking-to-machines/
 
 http://www.nltk.org/book/
+
+http://stackoverflow.com/questions/9706769/any-tutorials-for-developing-chatbots
